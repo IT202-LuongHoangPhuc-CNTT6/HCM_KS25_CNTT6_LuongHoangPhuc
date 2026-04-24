@@ -24,6 +24,18 @@ VALUES
 ('MacBook Air M2', 32000000, 5, 2),
 ('Tai nghe Bluetooth', 800000, 20, 3);
 
+UPDATE  products
+SET price = 26000000
+WHERE product_name ='iPhone 15';
+
+UPDATE products
+SET stock = stock + 10
+WHERE category_id = 1;
+
+DELETE FROM  products WHERE product_id = 4;
+DELETE FROM  products WHERE price < 1000000;
+
+
 SELECT * FROM products;
 SELECT * FROM products
 WHERE stock > 15;
